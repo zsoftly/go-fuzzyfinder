@@ -15,7 +15,7 @@ import (
 	"github.com/gdamore/tcell/v2"
 
 	fuzz "github.com/google/gofuzz"
-	fuzzyfinder "github.com/ktr0731/go-fuzzyfinder"
+	fuzzyfinder "github.com/zsoftly/go-fuzzyfinder"
 )
 
 type fuzzKey struct {

@@ -17,7 +17,7 @@ import (
 
 	"github.com/gdamore/tcell/v2"
 	"github.com/ktr0731/go-ansisgr"
-	"github.com/ktr0731/go-fuzzyfinder/matching"
+	"github.com/zsoftly/go-fuzzyfinder/matching"
 	runewidth "github.com/mattn/go-runewidth"
 	"github.com/pkg/errors"
 )

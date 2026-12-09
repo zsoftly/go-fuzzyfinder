@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	fuzzyfinder "github.com/ktr0731/go-fuzzyfinder"
+	fuzzyfinder "github.com/zsoftly/go-fuzzyfinder"
 	isatty "github.com/mattn/go-isatty"
 	"github.com/spf13/pflag"
 )
